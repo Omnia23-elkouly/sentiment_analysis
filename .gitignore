@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.db
+
+# Virtual env
+myenv/
+venv/
+env/
+.venv/
+pyvenv.cfg
+
+# Data files (لو مش عايزة ترفعي الداتا)
+data/
+*.csv
+*.sqlite
+*.db
+
+# HuggingFace / cache
+.cache/
+huggingface/
+
+# IDEs
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python packaging
+*.egg-info/
+dist/
+build/
+venv/
+__pycache__/
+*.pyc
